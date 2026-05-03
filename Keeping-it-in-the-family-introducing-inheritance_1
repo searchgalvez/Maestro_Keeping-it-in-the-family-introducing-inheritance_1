@@ -1,0 +1,19 @@
+class Pet:
+    def __init__(self, name):
+        self._name = name
+
+    def speak(self):
+        print("The pet makes a sound")
+
+class Cat(Pet):
+    pass
+
+class Hamster(Pet):
+    pass
+
+
+cat1 = Cat("hippo")
+cat1.speak()
+
+hamster1 = Hamster("cat")
+hamster1.speak()
